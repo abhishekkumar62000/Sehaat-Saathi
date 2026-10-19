@@ -11,7 +11,7 @@ import {
     BsPhoneVibrate, BsHeadset, BsLightningChargeFill, BsFillTelephoneOutboundFill,
     BsHeartPulseFill, BsAwardFill, BsHospitalFill, BsBuilding, BsCheckCircleFill,
     BsPersonPlusFill, BsChatQuoteFill, BsInfoCircleFill, BsQuote, BsPrinterFill,
-    BsQrCodeScan, BsSnow, BsSpeedometer, BsEyeFill
+    BsQrCodeScan, BsSnow, BsSpeedometer, BsEyeFill, BsDownload
 } from 'react-icons/bs';
 import {
     FaPhoneAlt, FaAmbulance, FaUserNurse, FaHandHoldingHeart, FaBurn,
@@ -290,7 +290,7 @@ const BloodBankHub = () => {
                         <strong className="text-amber-400 font-black">कोई भी मरीज खून की कमी से अपनी जान नहीं गंवाएगा!</strong> सेहत साथी ऐप की 24/7 आपातकालीन टीम मधुबनी, दरभंगा व बिहार के प्रमुख ब्लड बैंकों, अस्पतालों एवं रजिस्टर्ड वॉलिएंटियर डोनर्स से सीधे संपर्क करके मरीज के लिए तुरंत रक्त उपलब्ध करवाती है।
                     </p>
 
-                    <div className="flex flex-wrap justify-center gap-2.5 pt-2">
+                    <div className="flex flex-wrap justify-center items-center gap-2.5 pt-2">
                         <span className="px-3 py-1 rounded-xl bg-slate-950 border border-slate-800 text-[10px] sm:text-xs font-bold text-rose-300">
                             🩸 8 Blood Groups (A+, A-, B+, B-, O+, O-, AB+, AB-)
                         </span>
@@ -300,6 +300,15 @@ const BloodBankHub = () => {
                         <span className="px-3 py-1 rounded-xl bg-slate-950 border border-slate-800 text-[10px] sm:text-xs font-bold text-cyan-300">
                             🏥 Sadar Hospital & DMCH Network
                         </span>
+                        <a
+                            href="/data/sehaat_saathi_blood_bank_data.json"
+                            download="sehaat_saathi_blood_bank_data.json"
+                            className="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white text-[10px] sm:text-xs font-black uppercase tracking-wider flex items-center gap-1.5 shadow-lg border border-emerald-400/40 transition-all active:scale-95 cursor-pointer"
+                            title="Download Complete Blood Bank Hub JSON Data for Mobile App"
+                        >
+                            <BsDownload className="text-xs" />
+                            <span>Download Blood Bank JSON (App Data)</span>
+                        </a>
                     </div>
                 </div>
 

@@ -10,6 +10,10 @@
       "destination": "/api/index.js"
     },
     {
+      "source": "/google9ecbe0cb60cff68e.html",
+      "destination": "/google9ecbe0cb60cff68e.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

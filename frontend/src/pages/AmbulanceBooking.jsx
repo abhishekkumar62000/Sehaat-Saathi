@@ -8,7 +8,7 @@ import {
     BsXCircleFill, BsCheck, BsStarFill, BsHospital, BsTelephoneFill,
     BsWhatsapp, BsShareFill, BsCompass, BsSearch, BsFilter, BsCheckLg,
     BsEyeFill, BsPatchCheckFill, BsSuitHeartFill, BsShieldShaded, BsSpeedometer,
-    BsShieldCheck, BsHeadset
+    BsShieldCheck, BsHeadset, BsDownload
 } from 'react-icons/bs';
 import {
     FaAmbulance, FaUserNurse, FaLungs, FaBaby, FaHelicopter,
@@ -725,14 +725,25 @@ const AmbulanceBooking = () => {
                             </div>
                         </div>
 
-                        {/* Directory Count Header */}
-                        <div className="flex justify-between items-center px-1 sm:px-2">
+                        {/* Directory Count Header with App Data Download Button */}
+                        <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 px-1 sm:px-2">
                             <h3 className="text-sm sm:text-lg font-black text-white tracking-wide flex items-center gap-2">
                                 <FaAmbulance className="text-rose-500 shrink-0" /> <span>{filteredFleet.length} {t.showingCount}</span>
                             </h3>
-                            <span className="text-[10px] sm:text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 sm:px-3 py-1 rounded-full">
-                                {t.availablePill}
-                            </span>
+                            <div className="flex flex-wrap items-center gap-2">
+                                <a
+                                    href="/data/sehaat_saathi_ambulance_booking_data.json"
+                                    download="sehaat_saathi_ambulance_booking_data.json"
+                                    className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white text-[10px] sm:text-xs font-black uppercase tracking-wider shadow-lg transition-all active:scale-95 cursor-pointer border border-emerald-400/30"
+                                    title="Download Complete 50+ Ambulance Fleet JSON for Sehaat Saathi App"
+                                >
+                                    <BsDownload className="text-xs" />
+                                    <span>Download App JSON (50+ Data)</span>
+                                </a>
+                                <span className="text-[10px] sm:text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 sm:px-3 py-1 rounded-full">
+                                    {t.availablePill}
+                                </span>
+                            </div>
                         </div>
 
                         {/* 50+ Ambulance Cards Grid */}
