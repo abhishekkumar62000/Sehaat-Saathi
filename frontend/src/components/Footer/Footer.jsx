@@ -3,7 +3,7 @@ import {
   AiOutlineInstagram,
 } from "react-icons/ai";
 import { RiLinkedinBoxFill, RiBriefcase4Fill, RiGlobalLine } from "react-icons/ri";
-import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
+import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt, FaYoutube, FaFacebook } from "react-icons/fa";
 import { Link } from "react-router-dom";
 
 const aboutLinks = [
@@ -26,28 +26,45 @@ const serviceLinks = [
 export const socialLinks = [
   {
     id: "01",
-    path: "https://abhi-yadav.vercel.app/",
-    icon: <RiBriefcase4Fill className="group-hover:text-red-600 w-7 h-7" />,
+    label: "Sehaat Saathi Instagram",
+    path: "https://www.instagram.com/sehaatsaathi_app",
+    icon: <AiOutlineInstagram className="group-hover:text-pink-600 w-7 h-7" />,
   },
   {
     id: "02",
-    path: "https://techseva-it-solutions.vercel.app/",
-    icon: <RiGlobalLine className="group-hover:text-blue-500 w-7 h-7" />,
+    label: "Sehaat Saathi YouTube",
+    path: "https://youtube.com/@sehaatsaathiapp?si=bJ58d3PuLbuLB-bQ",
+    icon: <FaYoutube className="group-hover:text-red-600 w-7 h-7" />,
   },
   {
     id: "03",
-    path: "https://github.com/abhishekkumar62000",
-    icon: <AiFillGithub className="group-hover:text-black w-7 h-7" />,
+    label: "Sehaat Saathi Facebook",
+    path: "https://www.facebook.com/profile.php?id=61592724564675",
+    icon: <FaFacebook className="group-hover:text-blue-600 w-6 h-6" />,
   },
   {
     id: "04",
-    path: "https://www.instagram.com/developer__abhiii/",
-    icon: <AiOutlineInstagram className="group-hover:text-pink-600 w-8 h-8" />,
+    label: "Founder Portfolio",
+    path: "https://abhi-yadav.vercel.app/",
+    icon: <RiBriefcase4Fill className="group-hover:text-amber-600 w-6 h-6" />,
   },
   {
     id: "05",
-    path: "https://www.linkedin.com/in/abhishek-kumar-807853375/",
-    icon: <RiLinkedinBoxFill className="group-hover:text-blue-600 w-8 h-8" />,
+    label: "TechSeva IT Solutions",
+    path: "https://techseva-it-solutions.vercel.app",
+    icon: <RiGlobalLine className="group-hover:text-blue-500 w-6 h-6" />,
+  },
+  {
+    id: "06",
+    label: "Founder GitHub",
+    path: "https://github.com/abhishekkumar62000",
+    icon: <AiFillGithub className="group-hover:text-black w-6 h-6" />,
+  },
+  {
+    id: "07",
+    label: "Founder LinkedIn",
+    path: "https://www.linkedin.com/in/abhishek-kumar-807853375?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    icon: <RiLinkedinBoxFill className="group-hover:text-blue-600 w-7 h-7" />,
   },
 ];
 
@@ -187,7 +204,7 @@ const Footer = () => {
                 </div>
                 <div className="flex flex-col">
                   <span className="text-[14px] uppercase tracking-widest text-[#FF9933] font-black">Location</span>
-                  <span className="text-[15px] font-black text-gray-800 group-hover:text-gray-900 tracking-tighter">Bara Bazar Madhubani, Bihar</span>
+                  <a href="https://maps.app.goo.gl/vfUc5tFCFVEwVFu16" target="_blank" rel="noreferrer" className="text-[15px] font-black text-gray-800 hover:text-[#138808] tracking-tighter">Bara Bazar Madhubani, Bihar</a>
                 </div>
               </li>
               <li className="flex items-center gap-5 group cursor-pointer">
@@ -196,7 +213,7 @@ const Footer = () => {
                 </div>
                 <div className="flex flex-col">
                   <span className="text-[14px] uppercase tracking-widest text-[#2eb8a6] font-bold">Email Us</span>
-                  <a href="mailto:support@sehaatsaathi.com" className="text-[15px] font-bold text-gray-700 group-hover:text-[#2eb8a6]">support@sehaatsaathi.com</a>
+                  <a href="mailto:sehaatsaathi@gmail.com" className="text-[15px] font-bold text-gray-700 group-hover:text-[#2eb8a6]">sehaatsaathi@gmail.com</a>
                 </div>
               </li>
               <li className="flex items-center gap-5 group cursor-pointer">
@@ -204,10 +221,10 @@ const Footer = () => {
                   <FaPhoneAlt className="shrink-0 text-xl" />
                 </div>
                 <div className="flex flex-col">
-                  <span className="text-[14px] uppercase tracking-widest text-[#2eb8a6] font-bold">Call Anytime</span>
+                  <span className="text-[14px] uppercase tracking-widest text-[#2eb8a6] font-bold">Support 24/7</span>
                   <div className="text-[15px] font-bold text-gray-700">
-                    <a href="tel:+916200087830" className="group-hover:text-[#2eb8a6] block">(+91) 6200087830</a>
-                    <a href="tel:9470074183" className="group-hover:text-[#2eb8a6] block">9470074183</a>
+                    <a href="tel:+916200087830" className="group-hover:text-[#2eb8a6] block">+91 6200087830</a>
+                    <a href="tel:+919934276622" className="group-hover:text-[#2eb8a6] block">+91 9934276622 · 7667352632</a>
                   </div>
                 </div>
               </li>
@@ -217,17 +234,21 @@ const Footer = () => {
 
         {/* Dynamic Socials & Glass Bottom */}
         <div className="pt-12 border-t border-teal-200/40 flex flex-col md:flex-row justify-between items-center gap-8 bg-white/20 backdrop-blur-sm p-8 rounded-[40px] shadow-inner mb-4">
-          <div className="flex items-center space-x-8">
+          <div className="flex flex-wrap justify-center items-center gap-3 sm:gap-5">
             {socialLinks.map((socialLink) => (
-              <Link
+              <a
                 key={socialLink.id}
-                to={socialLink.path}
-                className="w-14 h-14 rounded-2xl tri-glass flex items-center justify-center text-gray-400 trasition-all duration-500 hover:-translate-y-4 hover:scale-110 group relative"
+                href={socialLink.path}
+                target="_blank"
+                rel="noreferrer"
+                title={socialLink.label}
+                aria-label={socialLink.label}
+                className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl tri-glass flex items-center justify-center text-gray-500 transition-all duration-500 hover:-translate-y-2 hover:scale-110 group relative"
               >
                 <span className="transition-transform duration-500 group-hover:rotate-[360deg] group-hover:text-orange-600">
                   {socialLink.icon}
                 </span>
-              </Link>
+              </a>
             ))}
           </div>
 

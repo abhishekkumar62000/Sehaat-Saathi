@@ -188,6 +188,35 @@ const SEOKeywordIsland = () => {
         emergency health service Bihar India contact number helpline.
         Sehaat Saathi App app for Android download, Sehat Sathi app download free.
       </p>
+
+      {/* === GIG-WISE HYPER-TARGETED SEARCH TAGS (AMBULANCE, BLOOD BANK, BEDS, PHARMACY, VIDEO CALL, OPD) === */}
+      <p>
+        AMBULANCE BOOKING GIGS: Sehaat Saathi ambulance booking, sehat sathi ambulance, 24/7 ambulance madhubani,
+        emergency ambulance bihar, icu ventilator ambulance madhubani, als cardiac ambulance darbhanga,
+        bls oxygen ambulance patna, nicu baby incubator ambulance bihar, air ambulance patna delhi aiims,
+        ambulance near me madhubani rajnagar khajauli jaynagar benipatti jhanjharpur phulparas sakri,
+        ambulance helpline number 6200087830 9934276622, private ambulance fixed rate madhubani to dmch pmch.
+
+        BLOOD BANK GIGS: Sehaat Saathi blood bank hub, sehat sathi blood bank, emergency blood bank madhubani,
+        blood donor near me bihar, o negative o- blood urgent madhubani, ab negative blood donor darbhanga,
+        a positive b positive o positive ab positive blood availability sadar hospital madhubani,
+        red cross blood bank madhubani, dmch blood bank darbhanga, pmch blood bank patna,
+        dengue platelets sdp rdp donor madhubani, fresh frozen plasma ffp prbc blood unit bihar.
+
+        BED AVAILABILITY GIGS: live hospital bed availability bihar, icu bed availability madhubani darbhanga patna,
+        ventilator bed near me bihar, oxygen bed status dmch pmch aiims patna, emergency casualty bed tracker,
+        sadar hospital opd bed status, medanta abhi hospital madhubani icu beds, nicu bed availability bihar.
+
+        PHARMACY HUB &amp; MEDICINE ORDER GIGS: Sehaat Saathi pharmacy hub, online medicine order madhubani bihar,
+        medicine home delivery 45 minutes india, medicine price compare generic vs branded india,
+        buy insulin online bihar, prescription medicine order online, generic dawai sasti dawai app india,
+        surgical kit glucometer bp monitor online order, medicine finder near me madhubani darbhanga patna.
+
+        DOCTOR &amp; VIDEO CALLING BOOKING GIGS: doctor booking app, video calling doctor booking,
+        online doctor video call madhubani bihar, lady doctor video consultation india, instant doctor call 5 minutes,
+        offline opd token pass booking, hospital queue skip app bihar, cardiologist neurologist dermatologist
+        gynecologist pediatrician orthopedic ent dentist psychiatrist online appointment bihar india.
+      </p>
     </div>
   );
 };

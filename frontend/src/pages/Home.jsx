@@ -18,6 +18,7 @@ import WhyChooseUs from "../components/Home/WhyChooseUs";
 import Articles from "../components/Home/Articles";
 import MetaHead from "../components/SEO/MetaHead";
 import SEOKeywordIsland from "../components/SEO/SEOKeywordIsland";
+import InteractiveSEOHub from "../components/Home/InteractiveSEOHub";
 
 const Home = () => {
   return (
@@ -47,6 +48,7 @@ const Home = () => {
       <WebsiteShowcase />
       <DownloadApp />
       <Articles />
+      <InteractiveSEOHub />
 
       <CallToActionBanner />
       <Testimonial />
