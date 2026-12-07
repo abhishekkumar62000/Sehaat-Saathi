@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { FaCheckCircle } from "react-icons/fa";
+import { FaCheckCircle, FaGlobe, FaInstagram, FaFacebook, FaYoutube, FaMapMarkerAlt, FaPhoneAlt, FaEnvelope } from "react-icons/fa";
 import aboutUsHero from "../assets/images/About.png";
 import bgImg from "../assets/images/bgImg.png";
 import AboutChairman from "../components/AboutUs/AboutChairman";
@@ -9,7 +9,7 @@ import AboutMD from "../components/AboutUs/AboutMD";
 import MetaHead from "../components/SEO/MetaHead";
 
 const AboutUs = () => {
-  const [activeTab, setActiveTab] = useState("aboutDC");
+  const [activeTab, setActiveTab] = useState("aboutChairman");
 
   const features = [
     "AI-Powered Virtual Doctor Chatbot",
@@ -23,8 +23,8 @@ const AboutUs = () => {
   ];
 
   const tabs = [
+    { id: "aboutChairman", label: "Founder & CEO (Abhishek Kumar)" },
     { id: "aboutDC", label: "Diagnostic Center" },
-    { id: "aboutChairman", label: "Chairman's Message" },
     { id: "aboutMD", label: "MD's Message" },
   ];
 
@@ -106,6 +106,58 @@ const AboutUs = () => {
 
           <div className="relative z-10 animate-in fade-in zoom-in-95 duration-500 min-h-[400px]">
             {renderTabContent()}
+          </div>
+        </div>
+      </section>
+
+      {/* Official Sehaat Saathi App Business & Social Connect Section */}
+      <section className="container mx-auto px-6 lg:px-16 mt-12">
+        <div className="bg-gradient-to-br from-slate-900 via-slate-950 to-emerald-950 rounded-[40px] p-8 lg:p-12 text-white shadow-2xl border border-emerald-500/20">
+          <div className="flex flex-col lg:flex-row justify-between gap-8 items-start lg:items-center">
+            <div className="space-y-3 max-w-2xl">
+              <span className="inline-block px-3.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-black uppercase tracking-widest">
+                Official Business &amp; Support Hub
+              </span>
+              <h2 className="text-2xl lg:text-3xl font-black tracking-tight">
+                <span className="text-[#FF9933]">Sehaat</span> <span className="text-[#138808]">Saathi</span> App — Verified Contacts &amp; Socials
+              </h2>
+              <p className="text-slate-300 text-sm flex items-center gap-2">
+                <FaMapMarkerAlt className="text-rose-400 shrink-0" />
+                <span><strong>Business Address:</strong> Bara Bazar, Madhubani, Bihar, India</span>
+              </p>
+              <div className="flex flex-wrap gap-4 text-xs font-bold text-slate-200 pt-1">
+                <a href="tel:+916200087830" className="flex items-center gap-1.5 hover:text-emerald-400 transition-colors">
+                  <FaPhoneAlt className="text-emerald-400" /> +91 6200087830
+                </a>
+                <a href="tel:+919934276622" className="flex items-center gap-1.5 hover:text-emerald-400 transition-colors">
+                  <FaPhoneAlt className="text-emerald-400" /> +91 9934276622
+                </a>
+                <a href="tel:+917667352632" className="flex items-center gap-1.5 hover:text-emerald-400 transition-colors">
+                  <FaPhoneAlt className="text-emerald-400" /> +91 7667352632
+                </a>
+                <a href="mailto:sehaatsaathi@gmail.com" className="flex items-center gap-1.5 hover:text-amber-400 transition-colors">
+                  <FaEnvelope className="text-amber-400" /> sehaatsaathi@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap gap-2.5">
+              <a href="https://www.sehaatsaathi.com" target="_blank" rel="noreferrer" className="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-amber-500 hover:text-slate-950 text-xs font-bold flex items-center gap-2 transition-all">
+                <FaGlobe /> Website
+              </a>
+              <a href="https://www.instagram.com/sehaatsaathi_app" target="_blank" rel="noreferrer" className="px-4 py-2.5 rounded-xl bg-rose-500/20 hover:bg-rose-600 text-rose-200 hover:text-white text-xs font-bold flex items-center gap-2 transition-all">
+                <FaInstagram /> Instagram
+              </a>
+              <a href="https://youtube.com/@sehaatsaathiapp?si=bJ58d3PuLbuLB-bQ" target="_blank" rel="noreferrer" className="px-4 py-2.5 rounded-xl bg-red-600/20 hover:bg-red-600 text-red-200 hover:text-white text-xs font-bold flex items-center gap-2 transition-all">
+                <FaYoutube /> YouTube
+              </a>
+              <a href="https://www.facebook.com/profile.php?id=61592724564675" target="_blank" rel="noreferrer" className="px-4 py-2.5 rounded-xl bg-blue-600/20 hover:bg-blue-600 text-blue-200 hover:text-white text-xs font-bold flex items-center gap-2 transition-all">
+                <FaFacebook /> Facebook
+              </a>
+              <a href="https://maps.app.goo.gl/vfUc5tFCFVEwVFu16" target="_blank" rel="noreferrer" className="px-4 py-2.5 rounded-xl bg-emerald-600/20 hover:bg-emerald-600 text-emerald-200 hover:text-white text-xs font-bold flex items-center gap-2 transition-all">
+                <FaMapMarkerAlt /> Google Map
+              </a>
+            </div>
           </div>
         </div>
       </section>

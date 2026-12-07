@@ -3,7 +3,8 @@ import { Link } from "react-router-dom";
 import { 
   FaLinkedin, FaGlobe, FaRocket, FaInstagram, FaFacebook, FaGithub,
   FaCheckCircle, FaQuoteLeft, FaHospital, FaVideo, FaAmbulance, 
-  FaTint, FaBed, FaPills, FaHome, FaRobot, FaPhoneAlt, FaLaptopCode, FaHeartbeat
+  FaTint, FaBed, FaPills, FaHome, FaRobot, FaPhoneAlt, FaLaptopCode, FaHeartbeat,
+  FaYoutube, FaMapMarkerAlt, FaEnvelope, FaGraduationCap, FaNewspaper
 } from "react-icons/fa";
 import { BsArrowRight, BsStars, BsShieldCheck } from "react-icons/bs";
 import founderImg from "../../assets/images/about/Founder.png";
@@ -133,14 +134,24 @@ const AboutChairman = () => {
                 Abhishek Kumar
               </h3>
               <p itemProp="jobTitle" className="text-xs text-amber-400 font-bold uppercase tracking-widest mt-1">
-                Founder &amp; CEO — Sehaat Saathi App
+                AI/ML Engineer · HealthTech &amp; EduTech Entrepreneur 🤝
               </p>
-              <p className="text-xs text-indigo-300 font-semibold mt-1">
-                Founder — TechSeva IT Solutions
+              <p className="text-xs text-emerald-300 font-semibold mt-1">
+                Founder &amp; CEO — Sehaat Saathi App (Live on Google Play Store)
               </p>
-              <p className="text-[11px] text-slate-400 mt-1">
-                AI/ML Engineer · Entrepreneur · Multiple Startup Founder
+              <p className="text-[11px] text-indigo-300 font-semibold mt-0.5">
+                Founder — TechSeva IT Solutions · EduSchool Saathi · Bihar News Media House
               </p>
+              <div className="mt-3 flex flex-col items-center gap-1 text-[11px] text-slate-300">
+                <a href="mailto:abhishekkumar23096@gmail.com" className="hover:text-amber-300 transition-colors flex items-center gap-1.5">
+                  <FaEnvelope className="text-amber-400" /> abhishekkumar23096@gmail.com
+                </a>
+                <div className="flex items-center gap-2">
+                  <a href="tel:+916200087830" className="hover:text-emerald-300 transition-colors">+91 6200087830</a>
+                  <span>·</span>
+                  <a href="tel:+919470074183" className="hover:text-emerald-300 transition-colors">+91 9470074183</a>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -165,7 +176,7 @@ const AboutChairman = () => {
               </p>
             </div>
 
-            {/* Dual Venture Mini-Boxes */}
+            {/* 4 Venture Mini-Boxes */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
               <div className="bg-white/5 border border-white/10 p-4 rounded-2xl backdrop-blur-sm hover:border-emerald-500/50 transition-all">
                 <div className="flex items-center gap-2.5 text-emerald-400 font-bold text-sm mb-1">
@@ -173,7 +184,7 @@ const AboutChairman = () => {
                   <span>Sehaat Saathi App</span>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  India&apos;s #1 AI Healthcare platform for offline doctor booking, 5-min video calls, ambulances, blood bank &amp; pharmacy hubs.
+                  Live on Google Play Store! India&apos;s #1 AI Healthcare platform for offline OPD tokens, video doctor calls, 24/7 ambulances, blood bank &amp; pharmacy hubs.
                 </p>
               </div>
 
@@ -183,7 +194,27 @@ const AboutChairman = () => {
                   <span>TechSeva IT Solutions</span>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  Full-cycle software development &amp; IT agency providing custom AI/ML systems, cloud architectures, mobile &amp; web apps for enterprises worldwide.
+                  Full-cycle AI/ML, cloud, web &amp; mobile app engineering company powering enterprise and startup innovation.
+                </p>
+              </div>
+
+              <div className="bg-white/5 border border-white/10 p-4 rounded-2xl backdrop-blur-sm hover:border-amber-500/50 transition-all">
+                <div className="flex items-center gap-2.5 text-amber-400 font-bold text-sm mb-1">
+                  <FaGraduationCap className="text-lg" />
+                  <span>EduSchool Saathi Company</span>
+                </div>
+                <p className="text-xs text-slate-300 leading-relaxed">
+                  Next-generation EduTech SaaS ecosystem transforming school management, digital learning, and smart classrooms.
+                </p>
+              </div>
+
+              <div className="bg-white/5 border border-white/10 p-4 rounded-2xl backdrop-blur-sm hover:border-rose-500/50 transition-all">
+                <div className="flex items-center gap-2.5 text-rose-400 font-bold text-sm mb-1">
+                  <FaNewspaper className="text-lg" />
+                  <span>Bihar News Media House</span>
+                </div>
+                <p className="text-xs text-slate-300 leading-relaxed">
+                  Running Media House building fast, credible regional journalism and digital news infrastructure across Bihar.
                 </p>
               </div>
             </div>
@@ -191,18 +222,18 @@ const AboutChairman = () => {
             {/* Interactive Verified Links */}
             <div className="pt-4 border-t border-white/10">
               <span className="text-[11px] font-black uppercase tracking-wider text-slate-400 block mb-3">
-                Official Profiles &amp; Direct Portals
+                Founder Profiles &amp; Official Sehaat Saathi App Portals
               </span>
               <div className="flex flex-wrap items-center gap-2.5">
                 <a
-                  href="https://www.linkedin.com/in/abhishek-kumar-807853375/"
+                  href="https://www.linkedin.com/in/abhishek-kumar-807853375?utm_source=share_via&utm_content=profile&utm_medium=member_android"
                   target="_blank"
                   rel="noreferrer"
                   itemProp="sameAs"
                   className="flex items-center gap-2 px-3.5 py-2 bg-blue-600/20 hover:bg-blue-600 text-blue-300 hover:text-white rounded-xl border border-blue-400/30 text-xs font-bold transition-all shadow-sm active:scale-95"
                 >
-                  <FaLinkedin className="text-sm text-blue-400 group-hover:text-white" />
-                  <span>LinkedIn Profile</span>
+                  <FaLinkedin className="text-sm text-blue-400" />
+                  <span>LinkedIn</span>
                 </a>
                 <a
                   href="https://github.com/abhishekkumar62000"
@@ -211,55 +242,73 @@ const AboutChairman = () => {
                   itemProp="sameAs"
                   className="flex items-center gap-2 px-3.5 py-2 bg-slate-700/40 hover:bg-slate-700 text-slate-200 hover:text-white rounded-xl border border-slate-500/30 text-xs font-bold transition-all shadow-sm active:scale-95"
                 >
-                  <FaGithub className="text-sm text-slate-300 group-hover:text-white" />
+                  <FaGithub className="text-sm text-slate-300" />
                   <span>GitHub (@abhishekkumar62000)</span>
                 </a>
                 <a
-                  href="https://abhi-yadav.vercel.app/"
-                  target="_blank"
-                  rel="noreferrer"
-                  itemProp="url"
-                  className="flex items-center gap-2 px-3.5 py-2 bg-purple-600/20 hover:bg-purple-600 text-purple-300 hover:text-white rounded-xl border border-purple-400/30 text-xs font-bold transition-all shadow-sm active:scale-95"
-                >
-                  <FaGlobe className="text-sm text-purple-400 group-hover:text-white" />
-                  <span>Founder Portfolio</span>
-                </a>
-                <a
-                  href="https://techseva-it-solutions.vercel.app/"
+                  href="https://techseva-it-solutions.vercel.app"
                   target="_blank"
                   rel="noreferrer"
                   className="flex items-center gap-2 px-3.5 py-2 bg-emerald-600/20 hover:bg-emerald-600 text-emerald-300 hover:text-white rounded-xl border border-emerald-400/30 text-xs font-bold transition-all shadow-sm active:scale-95"
                 >
-                  <FaRocket className="text-sm text-emerald-400 group-hover:text-white" />
-                  <span>TechSeva IT Solutions Agency</span>
+                  <FaRocket className="text-sm text-emerald-400" />
+                  <span>TechSeva IT Solutions</span>
                 </a>
                 <a
-                  href="https://www.instagram.com/developer__abhiii/"
+                  href="https://www.instagram.com/developer__abhiii"
                   target="_blank"
                   rel="noreferrer"
                   itemProp="sameAs"
                   className="flex items-center gap-2 px-3.5 py-2 bg-gradient-to-r from-purple-600/30 to-pink-600/30 hover:from-purple-600 hover:to-pink-600 text-pink-300 hover:text-white rounded-xl border border-pink-400/30 text-xs font-bold transition-all shadow-sm active:scale-95"
                 >
-                  <FaInstagram className="text-sm text-pink-400 group-hover:text-white" />
+                  <FaInstagram className="text-sm text-pink-400" />
                   <span>Founder Insta (@developer__abhiii)</span>
                 </a>
                 <a
-                  href="https://www.instagram.com/sehaatsaathi/"
+                  href="https://www.sehaatsaathi.com"
+                  target="_blank"
+                  rel="noreferrer"
+                  itemProp="url"
+                  className="flex items-center gap-2 px-3.5 py-2 bg-amber-500/20 hover:bg-amber-500 text-amber-300 hover:text-slate-950 rounded-xl border border-amber-400/30 text-xs font-bold transition-all shadow-sm active:scale-95"
+                >
+                  <FaGlobe className="text-sm" />
+                  <span>www.sehaatsaathi.com</span>
+                </a>
+                <a
+                  href="https://www.instagram.com/sehaatsaathi_app"
                   target="_blank"
                   rel="noreferrer"
                   className="flex items-center gap-2 px-3.5 py-2 bg-rose-600/20 hover:bg-rose-600 text-rose-300 hover:text-white rounded-xl border border-rose-400/30 text-xs font-bold transition-all shadow-sm active:scale-95"
                 >
-                  <FaInstagram className="text-sm text-rose-400 group-hover:text-white" />
-                  <span>Sehaat Saathi App Official</span>
+                  <FaInstagram className="text-sm text-rose-400" />
+                  <span>@sehaatsaathi_app</span>
                 </a>
                 <a
-                  href="https://www.facebook.com/people/Sehaat-Saathi-Healthcare-Platform/61592724564675/"
+                  href="https://youtube.com/@sehaatsaathiapp?si=bJ58d3PuLbuLB-bQ"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex items-center gap-2 px-3.5 py-2 bg-red-600/20 hover:bg-red-600 text-red-300 hover:text-white rounded-xl border border-red-500/30 text-xs font-bold transition-all shadow-sm active:scale-95"
+                >
+                  <FaYoutube className="text-sm text-red-400" />
+                  <span>YouTube</span>
+                </a>
+                <a
+                  href="https://www.facebook.com/profile.php?id=61592724564675"
                   target="_blank"
                   rel="noreferrer"
                   className="flex items-center gap-2 px-3.5 py-2 bg-blue-700/20 hover:bg-blue-700 text-blue-200 hover:text-white rounded-xl border border-blue-500/30 text-xs font-bold transition-all shadow-sm active:scale-95"
                 >
-                  <FaFacebook className="text-sm text-blue-400 group-hover:text-white" />
+                  <FaFacebook className="text-sm text-blue-400" />
                   <span>Facebook Page</span>
+                </a>
+                <a
+                  href="https://maps.app.goo.gl/vfUc5tFCFVEwVFu16"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex items-center gap-2 px-3.5 py-2 bg-teal-600/20 hover:bg-teal-600 text-teal-200 hover:text-white rounded-xl border border-teal-400/30 text-xs font-bold transition-all shadow-sm active:scale-95"
+                >
+                  <FaMapMarkerAlt className="text-sm text-teal-400" />
+                  <span>Google Map (Madhubani HQ)</span>
                 </a>
               </div>
             </div>

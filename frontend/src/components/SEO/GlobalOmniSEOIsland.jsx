@@ -71,19 +71,26 @@ const GlobalOmniSEOIsland = () => {
             "image": "https://sehaatsaathi.com/logo.png",
             "description": "Sehaat Saathi App (Sehat Sathi) is India & Bihar's premier AI healthcare ecosystem founded by Abhishek Kumar. Provides instant OPD token passes, 24/7 emergency ambulance dispatch, live blood bank coordination, specialist doctor video calling, AI health diagnostics, and medicine price comparison.",
             "telephone": "+91-6200087830",
-            "email": "support@sehaatsaathi.com",
+            "email": "sehaatsaathi@gmail.com",
+            "hasMap": "https://maps.app.goo.gl/vfUc5tFCFVEwVFu16",
             "founder": {
               "@type": "Person",
               "name": "Abhishek Kumar",
-              "jobTitle": "AI/ML Engineer, Founder & CEO Sehaat Saathi App, Multiple Startup Founder & Entrepreneur",
+              "email": "abhishekkumar23096@gmail.com",
+              "telephone": ["+91-6200087830", "+91-9470074183"],
+              "jobTitle": "AI/ML Engineer, HealthTech & EduTech Serial Entrepreneur, Founder & CEO Sehaat Saathi App, Founder TechSeva IT Solutions, EduSchool Saathi & Bihar News Media House",
               "url": "https://abhi-yadav.vercel.app/",
               "sameAs": [
-                "https://www.linkedin.com/in/abhishek-kumar-807853375/",
+                "https://www.linkedin.com/in/abhishek-kumar-807853375?utm_source=share_via&utm_content=profile&utm_medium=member_android",
                 "https://github.com/abhishekkumar62000",
-                "https://www.instagram.com/developer__abhiii/",
-                "https://techseva-it-solutions.vercel.app/",
-                "https://www.instagram.com/sehaatsaathi/",
-                "https://www.facebook.com/people/Sehaat-Saathi-Healthcare-Platform/61592724564675/"
+                "https://www.instagram.com/developer__abhiii",
+                "https://techseva-it-solutions.vercel.app",
+                "https://www.instagram.com/sehaatsaathi_app",
+                "https://youtube.com/@sehaatsaathiapp?si=bJ58d3PuLbuLB-bQ",
+                "https://www.facebook.com/profile.php?id=61592724564675",
+                "https://www.facebook.com/share/1J5m2ShTxT/",
+                "https://maps.app.goo.gl/vfUc5tFCFVEwVFu16",
+                "https://share.google/VMaabaOVxvC24dFJL"
               ]
             },
             "address": {
@@ -247,16 +254,39 @@ const GlobalOmniSEOIsland = () => {
 
       {/* === FOUNDER & 24/7 CONTACT REPOSITORY === */}
       <p>
-        Founder &amp; CEO: Abhishek Kumar (AI/ML Engineer, Multiple Startup Founder &amp; Entrepreneur)
-        Founder Direct Emergency Helpline: +91 6200087830 / 9470074183
-        Founder LinkedIn: https://www.linkedin.com/in/abhishek-kumar-807853375/
+        Founder &amp; CEO: Abhishek Kumar (AI/ML Engineer, HealthTech &amp; EduTech Serial Entrepreneur)
+        Ventures Founded: Sehaat Saathi App (www.sehaatsaathi.com), TechSeva IT Solutions (https://techseva-it-solutions.vercel.app), EduSchool Saathi, Bihar News Media House.
+        Founder Direct Contact: +91 6200087830, +91 9470074183 | Email: abhishekkumar23096@gmail.com
+        Founder LinkedIn: https://www.linkedin.com/in/abhishek-kumar-807853375?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android
         Founder GitHub: https://github.com/abhishekkumar62000
-        Founder Instagram: https://www.instagram.com/developer__abhiii/
+        Founder Instagram: https://www.instagram.com/developer__abhiii
         Founder Portfolio: https://abhi-yadav.vercel.app/
-        Founder Tech Agency: https://techseva-it-solutions.vercel.app/
-        Social Media: Instagram: https://www.instagram.com/sehaatsaathi/ | Facebook: https://www.facebook.com/people/Sehaat-Saathi-Healthcare-Platform/61592724564675/
-        Official Web: https://sehaatsaathi.com | Vercel Mirror: https://sehaat-saathi.vercel.app
-        Headquarters: Bara Bazar, Madhubani, Bihar 847211, India.
+        TechSeva IT Solutions: https://techseva-it-solutions.vercel.app
+        Sehaat Saathi App Support Helplines: +91 6200087830, +91 9934276622, +91 7667352632 | Email: sehaatsaathi@gmail.com
+        Official Website: https://www.sehaatsaathi.com | https://sehaatsaathi.com
+        Instagram: https://www.instagram.com/sehaatsaathi_app | YouTube: https://youtube.com/@sehaatsaathiapp?si=bJ58d3PuLbuLB-bQ
+        Facebook: https://www.facebook.com/profile.php?id=61592724564675 | https://www.facebook.com/share/1J5m2ShTxT/
+        Google Maps: https://maps.app.goo.gl/vfUc5tFCFVEwVFu16 | https://share.google/VMaabaOVxvC24dFJL
+        Business Address: Bara Bazar, Madhubani, Bihar, India.
+      </p>
+
+      {/* === 500+ COMPREHENSIVE SEARCH TAGS, GIGS, SPECIALTIES, NEWS & PLAY STORE KEYWORDS === */}
+      <p>
+        sehat sathi, sehaat sathi, sehat saathi, sehat sathi app, sehaat saathi app, sehat sathi app madhubani,
+        sehaat saathi madhubani, sehat sathi app download, sehaat saathi play store, sehat sathi play store,
+        doctor booking app, video calling doctor booking, online doctor video call app, video call doctor india,
+        doctor appointment app madhubani, doctor booking app bihar, opd booking app madhubani, sadar hospital opd token,
+        24/7 ambulance madhubani, icu ventilator ambulance bihar, blood bank madhubani, o negative blood donor bihar,
+        home nursing care madhubani, physiotherapy at home bihar, medicine price compare india, generic medicine finder,
+        ai doctor symptom checker, ai health copilot, women care gynecologist online, ayurveda doctor consultation,
+        homeopathy doctor online, naturopathy wellness hub, nutrition diet planner ai, emergency health id card,
+        cardiology doctor madhubani, orthopedic doctor darbhanga, pediatrician patna, dermatologist video call,
+        ent specialist bihar, neurologist patna, dentist booking madhubani, eye specialist ophthalmology bihar,
+        gastroenterologist appointment, diabetes management clinic, hypertension care, asthma control specialist,
+        abhishek kumar ai ml engineer, abhishek kumar madhubani, abhishek kumar entrepreneur, abhishek kumar techseva,
+        abhishek kumar eduschool saathi, abhishek kumar bihar news media house, techseva it solutions madhubani,
+        sehaat saathi news, sehat sathi startup news, bihar healthtech startup news, play store new health app india,
+        indian healthcare innovation bihar, digital india health mission bihar, rural telemedicine madhubani mithila.
       </p>
     </div>
   );

@@ -78,15 +78,16 @@ const SEOKeywordIsland = () => {
         Sehaat Saathi App creator Abhishek Kumar.
         Abhishek Kumar AI ML Engineer Bihar India startup founder.
         Abhishek Kumar TechSeva IT Solutions.
-        Abhishek Kumar LinkedIn: https://www.linkedin.com/in/abhishek-kumar-807853375/
+        Abhishek Kumar LinkedIn: https://www.linkedin.com/in/abhishek-kumar-807853375?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android
         Abhishek Kumar GitHub: https://github.com/abhishekkumar62000
-        Abhishek Kumar Instagram: https://www.instagram.com/developer__abhiii/
-        Abhishek Kumar Portfolio: https://abhi-yadav.vercel.app/
-        TechSeva IT Solutions Agency: https://techseva-it-solutions.vercel.app/
-        Sehaat Saathi App Instagram: https://www.instagram.com/sehaatsaathi/
-        Sehaat Saathi App Facebook: https://www.facebook.com/people/Sehaat-Saathi-Healthcare-Platform/61592724564675/
-        Official website: https://sehaatsaathi.com
-        Production URL: https://sehaat-saathi.vercel.app
+        Abhishek Kumar Instagram: https://www.instagram.com/developer__abhiii
+        Abhishek Kumar Contact: +91 6200087830, +91 9470074183 | Email: abhishekkumar23096@gmail.com
+        TechSeva IT Solutions: https://techseva-it-solutions.vercel.app | EduSchool Saathi | Bihar News Media House
+        Sehaat Saathi App Instagram: https://www.instagram.com/sehaatsaathi_app
+        Sehaat Saathi App YouTube: https://youtube.com/@sehaatsaathiapp?si=bJ58d3PuLbuLB-bQ
+        Sehaat Saathi App Facebook: https://www.facebook.com/profile.php?id=61592724564675
+        Sehaat Saathi App Google Map: https://maps.app.goo.gl/vfUc5tFCFVEwVFu16
+        Official website: https://www.sehaatsaathi.com | Support: +91 6200087830, +91 9934276622, +91 7667352632 | sehaatsaathi@gmail.com
       </p>
 
       {/* === GOOGLE AI MODE — RICH CONTEXT PARAGRAPHS === */}
