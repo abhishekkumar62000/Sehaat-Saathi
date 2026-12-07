@@ -12,10 +12,10 @@ const HeroSection = () => {
       className="container mx-auto min-h-[600px] lg:min-h-[800px] pt-10 pb-16 lg:pb-0 flex items-center tri-color-mesh rounded-[2rem] sm:rounded-[3rem] lg:rounded-[5rem] my-4 sm:my-8 lg:my-12 relative shadow-2xl shadow-orange-500/10 overflow-hidden px-4 sm:px-8 lg:px-16 cursor-pointer group/herosection"
     >
       {/* Decorative Ashoka Chakra Silhouette Background */}
-      <div className="absolute top-1/2 left-1/2 opacity-[0.08] pointer-events-none animate-ashok-chakra">
-        <div className="w-[300px] h-[300px] sm:w-[500px] sm:h-[500px] lg:w-[800px] lg:h-[800px] border-[15px] sm:border-[25px] lg:border-[40px] border-[#000080] rounded-full flex items-center justify-center">
-          {[...Array(24)].map((_, i) => (
-            <div key={i} className="absolute h-full w-[1.5px] sm:w-[2px] bg-[#000080]" style={{ transform: `rotate(${i * 15}deg)` }}></div>
+      <div className="absolute top-1/2 left-1/2 opacity-[0.08] pointer-events-none animate-ashok-chakra hidden sm:block">
+        <div className="w-[450px] h-[450px] lg:w-[750px] lg:h-[750px] border-[20px] lg:border-[36px] border-[#000080] rounded-full flex items-center justify-center">
+          {[...Array(12)].map((_, i) => (
+            <div key={i} className="absolute h-full w-[1.5px] sm:w-[2px] bg-[#000080]" style={{ transform: `rotate(${i * 30}deg)` }}></div>
           ))}
         </div>
       </div>
@@ -59,10 +59,10 @@ const HeroSection = () => {
         </svg>
       </div>
 
-      {/* Floating Particles */}
-      {[...Array(8)].map((_, i) => (
+      {/* Floating Particles (Desktop only for 60fps mobile scroll) */}
+      {[...Array(6)].map((_, i) => (
         <div key={`particle-${i}`}
-          className="absolute opacity-20 pointer-events-none animate-float-particle text-slate-400 font-bold"
+          className="hidden lg:block absolute opacity-20 pointer-events-none animate-float-particle text-slate-400 font-bold"
           style={{
             top: `${Math.random() * 100}%`,
             left: `${Math.random() * 100}%`,

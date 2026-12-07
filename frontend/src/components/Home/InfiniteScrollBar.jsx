@@ -1,18 +1,10 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { BsActivity, BsStars } from "react-icons/bs";
 
 const InfiniteScrollBar = () => {
-  const [livesSaved, setLivesSaved] = useState(15240);
+  const livesSaved = 15240;
   const [hoveredFeature, setHoveredFeature] = useState(null);
-
-  // Real-time Impact Counter Simulation
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setLivesSaved(prev => prev + Math.floor(Math.random() * 3));
-    }, 5000);
-    return () => clearInterval(interval);
-  }, []);
 
   const segments = [
     { text: "Welcome to Sehaat Saathi — Your Trusted Partner for Healthcare Services.", color: "text-orange-600", isBold: true },
@@ -49,7 +41,7 @@ const InfiniteScrollBar = () => {
   ];
 
   return (
-    <div className="overflow-hidden whitespace-nowrap w-full bg-slate-50/10 backdrop-blur-md py-3 sm:py-4 border-y border-white/40 relative group cursor-default">
+    <div className="overflow-hidden whitespace-nowrap w-full bg-slate-50/80 py-3 sm:py-4 border-y border-slate-200/70 relative group cursor-default">
       {/* Neural Pulse (EKG Line) Background */}
       <div className="absolute inset-0 opacity-[0.1] pointer-events-none overflow-hidden">
         <svg className="w-full h-full" viewBox="0 0 1000 100" preserveAspectRatio="none">

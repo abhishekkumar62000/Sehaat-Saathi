@@ -411,4 +411,58 @@ code {
 /* Mobile card flex shrink guard */
 .flex-shrink-0 {
     flex-shrink: 0;
+}
+
+/* === GLOBAL SMOOTHNESS & MOBILE GPU PERFORMANCE === */
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Defer layout & paint for off-screen Home sections */
+.perf-section {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 600px;
+}
+
+/* Eliminate heavy GPU blur/backdrop-filter lag on mobile & tablet screens */
+@media (max-width: 768px) {
+    .animate-blob,
+    .animate-float-dna,
+    .animate-float-particle,
+    .animate-ecg,
+    .animate-ashok-chakra,
+    .animate-spin-slow,
+    .animate-spin-linear,
+    .animate-spin-linear-mid,
+    .animate-spin-linear-slow {
+        animation: none !important;
+    }
+
+    [class*="blur-[1"],
+    [class*="blur-[2"],
+    .blur-3xl {
+        filter: blur(24px) !important;
+        opacity: 0.35 !important;
+    }
+
+    .backdrop-blur-2xl,
+    .backdrop-blur-xl {
+        backdrop-filter: blur(6px) !important;
+        -webkit-backdrop-filter: blur(6px) !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
 }

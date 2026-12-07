@@ -1,24 +1,33 @@
-import BestCard from "../components/Home/BestCard";
-import BestMedicalServices from "../components/Home/BestMedicalServices";
-import HealthCalculators from "../components/Home/Calculators/HealthCalculators";
-import CallToActionBanner from "../components/Home/CallToActionBanner";
-import ContactSection from "../components/Home/ContactSection";
-import Countdown from "../components/Home/Countdown";
-import DownloadApp from "../components/Home/DownloadApp";
-import FaqSection from "../components/Home/FaqSection";
+import { lazy, Suspense } from "react";
 import HeroSection from "../components/Home/HeroSection";
 import InfiniteScrollBar from "../components/Home/InfiniteScrollBar";
-import OurLocation from "../components/Home/OurLocation";
-import OurServices from "../components/Home/Services/OurServices";
 import OurSpecialService from "../components/Home/OurSpecialService";
-import AboutSection from "../components/Home/AboutSection";
-import WebsiteShowcase from "../components/Home/WebsiteShowcase";
-import Testimonial from "../components/Home/Testimonial";
-import WhyChooseUs from "../components/Home/WhyChooseUs";
-import Articles from "../components/Home/Articles";
 import MetaHead from "../components/SEO/MetaHead";
 import SEOKeywordIsland from "../components/SEO/SEOKeywordIsland";
-import InteractiveSEOHub from "../components/Home/InteractiveSEOHub";
+
+// Lazy-load below-the-fold sections for instant first paint & zero hang on mobile/desktop
+const AboutSection = lazy(() => import("../components/Home/AboutSection"));
+const BestCard = lazy(() => import("../components/Home/BestCard"));
+const OurServices = lazy(() => import("../components/Home/Services/OurServices"));
+const Countdown = lazy(() => import("../components/Home/Countdown"));
+const WhyChooseUs = lazy(() => import("../components/Home/WhyChooseUs"));
+const BestMedicalServices = lazy(() => import("../components/Home/BestMedicalServices"));
+const FaqSection = lazy(() => import("../components/Home/FaqSection"));
+const HealthCalculators = lazy(() => import("../components/Home/Calculators/HealthCalculators"));
+const WebsiteShowcase = lazy(() => import("../components/Home/WebsiteShowcase"));
+const DownloadApp = lazy(() => import("../components/Home/DownloadApp"));
+const Articles = lazy(() => import("../components/Home/Articles"));
+const InteractiveSEOHub = lazy(() => import("../components/Home/InteractiveSEOHub"));
+const CallToActionBanner = lazy(() => import("../components/Home/CallToActionBanner"));
+const Testimonial = lazy(() => import("../components/Home/Testimonial"));
+const OurLocation = lazy(() => import("../components/Home/OurLocation"));
+const ContactSection = lazy(() => import("../components/Home/ContactSection"));
+
+const SectionFallback = () => (
+  <div className="py-12 flex items-center justify-center">
+    <div className="w-8 h-8 border-4 border-orange-500 border-t-transparent rounded-full animate-spin"></div>
+  </div>
+);
 
 const Home = () => {
   return (
@@ -33,27 +42,25 @@ const Home = () => {
       <InfiniteScrollBar />
       <HeroSection />
       <OurSpecialService />
-      <AboutSection />
-      <BestCard />
 
-      <OurServices />
-      <Countdown />
-
-      <WhyChooseUs />
-      <BestMedicalServices />
-      <FaqSection />
-
-      <HealthCalculators />
-
-      <WebsiteShowcase />
-      <DownloadApp />
-      <Articles />
-      <InteractiveSEOHub />
-
-      <CallToActionBanner />
-      <Testimonial />
-      <OurLocation />
-      <ContactSection />
+      <Suspense fallback={<SectionFallback />}>
+        <div className="perf-section"><AboutSection /></div>
+        <div className="perf-section"><BestCard /></div>
+        <div className="perf-section"><OurServices /></div>
+        <div className="perf-section"><Countdown /></div>
+        <div className="perf-section"><WhyChooseUs /></div>
+        <div className="perf-section"><BestMedicalServices /></div>
+        <div className="perf-section"><FaqSection /></div>
+        <div className="perf-section"><HealthCalculators /></div>
+        <div className="perf-section"><WebsiteShowcase /></div>
+        <div className="perf-section"><DownloadApp /></div>
+        <div className="perf-section"><Articles /></div>
+        <div className="perf-section"><InteractiveSEOHub /></div>
+        <div className="perf-section"><CallToActionBanner /></div>
+        <div className="perf-section"><Testimonial /></div>
+        <div className="perf-section"><OurLocation /></div>
+        <div className="perf-section"><ContactSection /></div>
+      </Suspense>
     </>
   );
 };
