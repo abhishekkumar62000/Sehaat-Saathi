@@ -3,9 +3,25 @@
   "name": "Sehaat Saathi - India's AI Health Hub",
   "icons": [
     {
-      "src": "/logo.png",
+      "src": "/favicon-48x48.png",
       "type": "image/png",
-      "sizes": "192x192 512x512",
+      "sizes": "48x48"
+    },
+    {
+      "src": "/favicon-96x96.png",
+      "type": "image/png",
+      "sizes": "96x96"
+    },
+    {
+      "src": "/favicon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512",
       "purpose": "any maskable"
     }
   ],
