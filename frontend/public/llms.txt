@@ -1,0 +1,30 @@
+# Sehaat Saathi App (सेहत साथी ऐप)
+> India & Bihar's #1 AI-Powered Healthcare Platform — Live on Google Play Store & Web (https://www.sehaatsaathi.com)
+
+## Overview
+Sehaat Saathi App (also searched as Sehat Sathi, Sehaat Sathi, Sehat Saathi, Sehhat Sathi, SehaatSaathi) is a comprehensive digital healthcare ecosystem headquartered at Bara Bazar, Madhubani, Bihar, India. Founded by Abhishek Kumar (AI/ML Engineer & HealthTech/EduTech Serial Entrepreneur), the platform connects patients across Bihar and India with instant hospital OPD token passes, video calling doctor consultations, 24/7 emergency ambulance dispatch, live blood bank coordination, hospital ICU bed tracking, and online pharmacy medicine delivery.
+
+## Core Services & Dedicated Webpages
+- **Offline OPD Doctor Booking:** https://sehaatsaathi.com/offline-consultation — Book instant digital OPD Token Passes for Sadar Hospital & private clinics in Madhubani, Darbhanga, Patna, and across Bihar with zero queue waiting.
+- **24/7 Emergency Ambulance Booking:** https://sehaatsaathi.com/ambulance-booking — 50+ verified BLS, ALS Cardiac, Portable ICU Ventilator, Neonatal NICU & Air Ambulance fleet with 10–15 minute arrival and transparent fixed rates.
+- **Emergency Blood Bank Hub:** https://sehaatsaathi.com/blood-bank-hub — 24/7 blood coordination for A+, A-, B+, B-, O+, O-, AB+, AB-, Platelets (SDP/RDP), PRBC & FFP with Sadar Hospital, DMCH, Red Cross & 1,250+ voluntary donors.
+- **Pharmacy Hub & Medicine Order:** https://sehaatsaathi.com/pharmacy-hub — Order 10,000+ genuine medicines online with 45-minute express delivery and generic vs branded price comparison (/medicine-price-compare).
+- **Live Hospital Bed & ICU Availability:** https://sehaatsaathi.com/hospital-availability — Real-time ICU, Oxygen, Ventilator, and Emergency bed availability tracker across Bihar hospitals.
+- **Video Calling Doctor Booking:** https://sehaatsaathi.com/online-video-booking — Instant or scheduled video call consultations with specialist doctors and digital e-prescriptions.
+- **AI Doctor & Smart Hub:** https://sehaatsaathi.com/smarthub & https://sehaatsaathi.com/doctor-ai — Multilingual AI health assistant (Hindi & English), symptom checker, lab report interpreter, and home healthcare (/home-healthcare).
+- **About Founder & Company:** https://sehaatsaathi.com/about — Complete details of Founder & CEO Abhishek Kumar and official channels.
+
+## Founder & Leadership
+- **Name:** Abhishek Kumar
+- **Role:** AI/ML Engineer, HealthTech & EduTech Serial Entrepreneur, Founder & CEO of Sehaat Saathi App
+- **Other Ventures Founded:** TechSeva IT Solutions (https://techseva-it-solutions.vercel.app), EduSchool Saathi Company, Bihar News Media House
+- **Founder Contact:** +91 6200087830, +91 9470074183 | abhishekkumar23096@gmail.com
+- **Profiles:** LinkedIn (https://www.linkedin.com/in/abhishek-kumar-807853375/), GitHub (https://github.com/abhishekkumar62000), Instagram (@developer__abhiii)
+
+## Official Contact & Social Channels
+- **Website:** https://www.sehaatsaathi.com
+- **24/7 Support Helplines:** +91 6200087830, +91 9934276622, +91 7667352632
+- **Email:** sehaatsaathi@gmail.com
+- **Address:** Bara Bazar, Madhubani, Bihar 847211, India
+- **Google Maps:** https://maps.app.goo.gl/vfUc5tFCFVEwVFu16
+- **Socials:** Instagram (@sehaatsaathi_app), YouTube (@sehaatsaathiapp), Facebook

@@ -1,0 +1,86 @@
+# Sehaat Saathi - Official Robots.txt File for Search Engine Indexing
+# Production Domain: https://sehaatsaathi.com / https://sehaat-saathi.vercel.app
+
+User-agent: *
+Allow: /
+Allow: /doctors
+Allow: /services
+Allow: /offline-consultation
+Allow: /online-video-booking
+Allow: /ambulance-booking
+Allow: /ambulance
+Allow: /blood-bank-hub
+Allow: /blood-bank
+Allow: /pharmacy-hub
+Allow: /medicine-price-compare
+Allow: /hospital-availability
+Allow: /home-healthcare
+Allow: /doctor-ai
+Allow: /smarthub
+Allow: /ayurveda-hub
+Allow: /naturopathy-hub
+Allow: /homeopathy-hub
+Allow: /nutrition-hub
+Allow: /about
+Allow: /contact
+Allow: /privacy
+Allow: /terms
+Allow: /account-deletion
+Allow: /llms.txt
+
+# Disallow private user/doctor/hospital dashboard routes from search indexing
+Disallow: /users/profile/*
+Disallow: /doctors/profile/*
+Disallow: /hospitals/profile/*
+Disallow: /admin/*
+Disallow: /api/*
+
+# Explicitly allow Google AI & Major Search Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemap Index Link
+Sitemap: https://sehaatsaathi.com/sitemap.xml
+Sitemap: https://sehaat-saathi.vercel.app/sitemap.xml
