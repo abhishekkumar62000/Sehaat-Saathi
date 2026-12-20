@@ -210,9 +210,23 @@ const AI_MODE_FAQS = [
   },
 ];
 
+const DISTRICTS_QUICK = [
+  "Madhubani",
+  "Darbhanga",
+  "Patna",
+  "Muzaffarpur",
+  "Samastipur",
+  "Sitamarhi",
+  "Bhagalpur",
+  "Gaya",
+  "Purnia",
+  "Delhi AIIMS",
+];
+
 const InteractiveSEOHub = () => {
   const [searchTerm, setSearchTerm] = useState("");
   const [openFaqIndex, setOpenFaqIndex] = useState(0);
+  const [selectedCity, setSelectedCity] = useState("Madhubani");
 
   // Inject dynamic FAQPage JSON-LD for Google Search & AI Mode rich snippets
   useEffect(() => {
@@ -285,6 +299,29 @@ const InteractiveSEOHub = () => {
               placeholder="Search service or tag (e.g. ambulance, blood, video call, madhubani, medicine)..."
               className="w-full pl-12 pr-4 py-3.5 rounded-2xl bg-white border-2 border-slate-200 focus:border-[#138808] focus:outline-none text-sm font-medium text-slate-800 shadow-lg transition-all"
             />
+          </div>
+
+          {/* Interactive City / District Coverage Selector (Local SEO + WOW UX) */}
+          <div className="pt-3 space-y-2.5">
+            <div className="flex flex-wrap justify-center gap-2">
+              {DISTRICTS_QUICK.map((city) => (
+                <button
+                  key={city}
+                  type="button"
+                  onClick={() => setSelectedCity(city)}
+                  className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all ${
+                    selectedCity === city
+                      ? "bg-[#138808] text-white shadow-md scale-105"
+                      : "bg-white border border-slate-200 text-slate-600 hover:border-emerald-400"
+                  }`}
+                >
+                  📍 {city}
+                </button>
+              ))}
+            </div>
+            <p className="ai-answer-summary text-xs text-slate-600 font-semibold">
+              Showing 24/7 Active Services in <strong className="text-[#138808]">{selectedCity}</strong>: Offline OPD Token Pass · Video Doctor Call · 10-15 Min Ambulance · Blood Bank · Live ICU Beds · 45-Min Pharmacy
+            </p>
           </div>
         </div>
 

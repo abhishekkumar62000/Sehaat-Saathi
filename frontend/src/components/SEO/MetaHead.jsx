@@ -55,6 +55,35 @@ const MetaHead = ({
     }
     canonical.href = canonicalUrl;
 
+    // Dynamic BreadcrumbList JSON-LD for Google Search Breadcrumb Rich Results
+    const breadcrumbId = "dynamic-breadcrumb-jsonld";
+    let breadcrumbTag = document.getElementById(breadcrumbId);
+    if (!breadcrumbTag) {
+      breadcrumbTag = document.createElement("script");
+      breadcrumbTag.id = breadcrumbId;
+      breadcrumbTag.type = "application/ld+json";
+      document.head.appendChild(breadcrumbTag);
+    }
+    const cleanPath = canonicalUrl.replace("https://sehaatsaathi.com", "").replace(/^\/|\/$/g, "");
+    const segments = cleanPath ? cleanPath.split("/") : [];
+    const itemListElement = [
+      { "@type": "ListItem", position: 1, name: "Sehaat Saathi App", item: "https://sehaatsaathi.com/" },
+    ];
+    segments.forEach((seg, idx) => {
+      const label = seg.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+      itemListElement.push({
+        "@type": "ListItem",
+        position: idx + 2,
+        name: label,
+        item: `https://sehaatsaathi.com/${segments.slice(0, idx + 1).join("/")}`,
+      });
+    });
+    breadcrumbTag.innerHTML = JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement,
+    });
+
   }, [title, description, keywords, canonicalUrl]);
 
   return null;
