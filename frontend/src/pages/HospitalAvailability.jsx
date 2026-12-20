@@ -12,6 +12,7 @@ import { toast } from 'react-toastify';
 import confetti from 'canvas-confetti';
 import useFetchData from '../hooks/useFetchData';
 import { BASE_URL } from '../config';
+import MetaHead from '../components/SEO/MetaHead';
 
 const HospitalAvailability = () => {
     const navigate = useNavigate();
@@ -354,6 +355,12 @@ const HospitalAvailability = () => {
 
     return (
         <div className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 text-white pb-20" >
+            <MetaHead
+                title="Sehaat Saathi App Live Hospital Bed & ICU Availability | Bihar & India"
+                description="Check real-time ICU beds, Oxygen beds, Ventilators, and Emergency OPD slots across Madhubani, Darbhanga DMCH, Patna PMCH/AIIMS & Bihar hospitals on Sehaat Saathi App."
+                keywords="Sehaat Saathi Hospital Bed Availability, Live ICU Bed Tracker Bihar, Ventilator Bed Near Me Madhubani Darbhanga Patna, Oxygen Bed Availability, Sehat Sathi Hospital Beds"
+                canonicalUrl="https://sehaatsaathi.com/hospital-availability"
+            />
             {/* Hero Section */}
             < div className="relative overflow-hidden" >
                 <div className="absolute inset-0 bg-gradient-to-r from-red-600/20 via-pink-600/20 to-red-600/20 animate-pulse"></div>

@@ -10,6 +10,7 @@ import {
     BsActivity, BsHandIndexThumb
 } from 'react-icons/bs';
 import { pharmacyMedicines } from '../utils/pharmacyData';
+import MetaHead from '../components/SEO/MetaHead';
 
 const PharmacyHub = () => {
     const [cart, setCart] = useState([]);
@@ -104,6 +105,12 @@ const PharmacyHub = () => {
 
     return (
         <div className="min-h-screen bg-[#05080a] text-slate-100 font-inter overflow-hidden selection:bg-emerald-500/30">
+            <MetaHead
+                title="Sehaat Saathi App Pharmacy Hub | Order Medicines Online in 45 Mins Bihar & India"
+                description="Order 10,000+ genuine medicines, insulin, surgical kits & wellness products online on Sehaat Saathi App Pharmacy Hub with 45-minute express delivery across Madhubani, Darbhanga, Patna & India."
+                keywords="Sehaat Saathi Pharmacy Hub, Sehat Sathi Medicine Order, Online Medicine Delivery Madhubani Bihar, 45 Min Medicine Delivery India, Generic Medicine Finder, Sehaat Saathi App Pharmacy"
+                canonicalUrl="https://sehaatsaathi.com/pharmacy-hub"
+            />
 
             {/* Ambient Background */}
             <div className="fixed inset-0 pointer-events-none z-0">

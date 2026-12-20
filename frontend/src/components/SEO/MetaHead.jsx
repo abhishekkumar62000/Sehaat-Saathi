@@ -29,13 +29,22 @@ const MetaHead = ({
     }
     metaKeywords.content = keywords;
 
-    // Update Open Graph Title
+    // Update Open Graph Title, Description & URL
     let ogTitle = document.querySelector('meta[property="og:title"]');
     if (ogTitle) ogTitle.content = title;
 
-    // Update Open Graph Description
     let ogDesc = document.querySelector('meta[property="og:description"]');
     if (ogDesc) ogDesc.content = description;
+
+    let ogUrl = document.querySelector('meta[property="og:url"]');
+    if (ogUrl) ogUrl.content = canonicalUrl;
+
+    // Update Twitter Card Title & Description
+    let twTitle = document.querySelector('meta[name="twitter:title"]');
+    if (twTitle) twTitle.content = title;
+
+    let twDesc = document.querySelector('meta[name="twitter:description"]');
+    if (twDesc) twDesc.content = description;
 
     // Update Canonical URL
     let canonical = document.querySelector('link[rel="canonical"]');
